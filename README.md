@@ -35,6 +35,12 @@ Installazione di Docker Compose V2 su Debian/Ubuntu e progetti di esempio.
 - **[React/Vite su AWS EC2 (build Docker + Nginx + Caddy)](./docker/docker-React-Vite-Nginx-Caddy-AWS/)** — Build multi-stage sul server, deploy con `git pull`.
 - **[Script di utilità](./docker/scripts/)** — Cleanup completo e upgrade automatico di `docker-compose`.
 
+### 🦭 [Podman](./podman/)
+
+Alternativa a Docker senza demone e rootless di default.
+
+- **[Guida installazione + comandi principali](./podman/)** — Installazione su Debian/Ubuntu, configurazione rootless, compatibilità Docker, pod, Kubernetes YAML, `podman-compose`, avvio con systemd tramite Quadlet e auto-update.
+
 ### 🤖 [Ansible](./ansible/)
 
 Introduzione ad Ansible con playbook di esempio.
